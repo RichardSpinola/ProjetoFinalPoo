@@ -11,7 +11,7 @@ public class RoupaPMG extends Peca {
     }
 
     public void venda() {
-        System.out.print("Tamanho de " + getDescricao() + ":\n1 - P\n2 - M\n3 - G\n Opção: ");
+        System.out.print("Tamanho de " + getDescricao() + ":\n1 - P\n2 - M\n3 - G\nOpção: ");
         int tamanho = teclado.nextInt();
         switch (tamanho) {
             case 1:
