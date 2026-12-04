@@ -5,8 +5,8 @@ public class RoupaTamanhoUnico extends Peca {
     }
 
     public void venda() {
-        if (getQuantidade() < 1) {
-            System.out.println("Estoque esgotado para " + getDescricao() + ".");
+        if (getQuantidade() <= 0) {
+            System.out.println("Estoque esgotado para " + getDescricao());
             return;
         }
         setQuantidade(getQuantidade() - 1);
